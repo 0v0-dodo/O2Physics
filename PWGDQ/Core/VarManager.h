@@ -7922,7 +7922,7 @@ void VarManager::FillPairAlice3(T1 const& t1, T2 const& t2, float* values)
     m2 = o2::constants::physics::MassPionCharged;
   }
 
-if constexpr (pairType == kDecayToPrPi) {
+  if constexpr (pairType == kDecayToPrPi) {
     m1 = o2::constants::physics::MassProton;
     m2 = o2::constants::physics::MassPionCharged;
   }
