@@ -4224,8 +4224,8 @@ struct AnalysisAsymmetricPairing {
   }
 
   void processProtonPionSkimmed(MyEventsVtxCovZdcFitSelected const& events,
-                              o2::soa::Join<o2::aod::ReducedTracksAssoc, o2::aod::BarrelTrackCuts> const& barrelAssocs,
-                              MyBarrelTracksWithCovWithAmbiguities const& barrelTracks)
+                                o2::soa::Join<o2::aod::ReducedTracksAssoc, o2::aod::BarrelTrackCuts> const& barrelAssocs,
+                                MyBarrelTracksWithCovWithAmbiguities const& barrelTracks)
   {
     runAsymmetricPairing<true, VarManager::kDecayToPrPi, gkEventFillMapWithCovZdcFit, gkTrackFillMapWithCov>(events, trackAssocsPerCollision, barrelAssocs, barrelTracks);
   }
